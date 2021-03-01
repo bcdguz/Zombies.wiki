@@ -1,0 +1,3 @@
+# Background
+
+This game is a 2D Third-person survival shooter. It is a single player game with the objective of surviving infinite rounds of zombies. The more rounds the player survives the greater the score! A player has a set amount of lives that decreases if a zombie collides with the player model. A level is completed when a player has killed all the zombies in that wave. The game ends when the player loses all of their lives. Specific are outlined in the Functionality & MVP section.
