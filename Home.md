@@ -5,7 +5,7 @@ Welcome to the JSproject wiki!
 Live Link will go here...
 
 + [Background and Overview](https://github.com/bcdguz/JSproject/wiki/Background-and-Overview)
-+ Functionality & MVP
++ [Functionality & MVPs](https://github.com/bcdguz/JSproject/wiki/Functionality-and-MVPs)
 + WireFrames
 + Architecture and Technologies
 + Implementation Timeline
