@@ -6,7 +6,7 @@
 + There will be increasingly difficult levels
 + A player can lose the game by losing too many hearts
 
-## Bonus
+## Bonus/Future Features
 + Different weapons
 + Longest streak menu
 + Multiple Maps
