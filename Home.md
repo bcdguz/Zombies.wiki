@@ -6,6 +6,6 @@ Live Link will go here...
 
 + [Background and Overview](https://github.com/bcdguz/JSproject/wiki/Background-and-Overview)
 + [Functionality & MVPs](https://github.com/bcdguz/JSproject/wiki/Functionality-and-MVPs)
-+ WireFrames
++ WireFrames(https://github.com/bcdguz/JSproject/wiki/WireFrames)
 + [Architecture and Technologies](https://github.com/bcdguz/JSproject/wiki/Architecture-and-Technologies)
 + [Implementation Timeline](https://github.com/bcdguz/JSproject/wiki/Implementation-Timeline)
