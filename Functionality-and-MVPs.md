@@ -1,4 +1,4 @@
-# Functionality & MVPs
+# MVPs
 + Start and pause the game
     + Menu displaying game controls
 + Mute and unmute game sounds
