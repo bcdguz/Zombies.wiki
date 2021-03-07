@@ -1,12 +1,12 @@
 # MVPs
-+ Start and pause the game
-    + Modal menu displaying game controls
++ Game has a welcome page and instructions page
++ There will be a game over/play again page
 + Mute and unmute game sounds
 + User is able to shoot and kill zombies
-+ There will be increasingly difficult levels
-+ A player can lose the game by losing too many hearts
++ There will be increasingly difficult levels/waves
++ A player can lose the game by getting hit by a zombie
 
 ## Bonus/Future Features
 + Different weapons
-+ Longest streak menu
++ Longest streak scoreboard
 + Multiple Maps
