@@ -1,8 +1,10 @@
 This project will be implemented with the following technologies:
 * Vanilla JavaScript: This will contain the main game logic
-* Canvas/EaselJS: This will be used for animation and 2D graphics
+* Canvas: This will be used for animation and 2D graphics
 
 General Structure:
+* game.js
+    * Contains all the logic for running the game
 * board.js
     * Contains the main canvas stage
     * The actual playable portion of the app
