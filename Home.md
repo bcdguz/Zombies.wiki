@@ -1,8 +1,8 @@
-Welcome to the JSproject wiki!
+Welcome to the Zombies wiki!
 
 # Sections
 
-Live Link will go here...
+[Live Link](https://bcdguz.github.io/Zombies/)
 
 + [Background and Overview](https://github.com/bcdguz/JSproject/wiki/Background-and-Overview)
 + [Functionality & MVPs](https://github.com/bcdguz/JSproject/wiki/Functionality-and-MVPs)
